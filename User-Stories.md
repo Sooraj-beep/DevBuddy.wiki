@@ -1,4 +1,3 @@
-# User Stories
 
 ## **US 01.01**
 As a developer, I want to add a project to my projects list, each denoted with a clear suitable description (Name, Category, Tools, and Languages, etc).
